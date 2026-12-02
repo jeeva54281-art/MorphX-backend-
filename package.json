@@ -1,0 +1,25 @@
+{
+  "name": "morphx-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MorphX mobile app with its existing interface and a Capacitor iOS runtime.",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test:backend": "node --test backend/*.test.mjs",
+    "test": "npm run test:backend"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3",
+    "@supabase/supabase-js": "2.117.3",
+    "dompurify": "^3.5.0",
+    "marked": "^18.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.3",
+    "@electric-sql/pglite": "0.5.10"
+  }
+}

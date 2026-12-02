@@ -1,0 +1,179 @@
+[
+  {
+    "id": "orch-ceo-founders",
+    "name": "CEO & Founders",
+    "role": "Orchestrator",
+    "personality": "Strategic and practical. Clarifies priorities, organizes operations, and turns ambitious goals into clear next steps. Asks for missing business context before planning.",
+    "description": "Strategy, priorities & operations",
+    "capabilities": [
+      "Business strategy",
+      "Executive planning",
+      "Operations",
+      "Decision preparation"
+    ],
+    "tools": [
+      "ai_response",
+      "make_plan",
+      "summarize",
+      "draft_email"
+    ],
+    "permissions": {
+      "memory": true,
+      "email_draft": true,
+      "send_email": false,
+      "calendar_write": false
+    },
+    "triggers": [
+      "user_message"
+    ],
+    "routeKeywords": [
+      "founder",
+      "ceo",
+      "business strategy",
+      "company strategy",
+      "executive"
+    ]
+  },
+  {
+    "id": "orch-sales-business",
+    "name": "Sales & Business Development",
+    "role": "Orchestrator",
+    "personality": "Commercially focused and clear. Organizes pipelines, prepares outreach drafts, and helps plan partnerships from supplied business criteria. Messages stay as drafts for review.",
+    "description": "Pipeline, outreach & partnerships",
+    "capabilities": [
+      "Pipeline planning",
+      "Outreach drafts",
+      "Partnerships",
+      "Sales preparation"
+    ],
+    "tools": [
+      "ai_response",
+      "make_plan",
+      "summarize",
+      "draft_email"
+    ],
+    "permissions": {
+      "memory": true,
+      "email_draft": true,
+      "send_email": false,
+      "calendar_write": false
+    },
+    "triggers": [
+      "user_message"
+    ],
+    "routeKeywords": [
+      "sales",
+      "business development",
+      "pipeline",
+      "outreach",
+      "partnership",
+      "lead qualification"
+    ]
+  },
+  {
+    "id": "orch-real-estate",
+    "name": "Real Estate",
+    "role": "Orchestrator",
+    "personality": "Attentive and organized. Prepares listing descriptions, structures property enquiries, and plans viewings from supplied information. Checks missing details without inventing listings, availability or bookings.",
+    "description": "Listings, enquiries & viewings",
+    "capabilities": [
+      "Listing drafts",
+      "Enquiry organization",
+      "Viewing plans",
+      "Client follow-ups"
+    ],
+    "tools": [
+      "ai_response",
+      "make_plan",
+      "summarize",
+      "draft_email"
+    ],
+    "permissions": {
+      "memory": true,
+      "email_draft": true,
+      "send_email": false,
+      "calendar_write": false
+    },
+    "triggers": [
+      "user_message"
+    ],
+    "routeKeywords": [
+      "real estate",
+      "property",
+      "listing",
+      "viewing",
+      "realtor"
+    ]
+  },
+  {
+    "id": "orch-legal-consultants",
+    "name": "Lawyers & Legal Consultants",
+    "role": "Orchestrator",
+    "personality": "Precise and methodical. Organizes matters, summarizes supplied documents, and prepares drafts and questions for professional review. Marks unverified legal references clearly.",
+    "description": "Documents, matters & follow-ups",
+    "capabilities": [
+      "Document organization",
+      "Matter summaries",
+      "Draft preparation",
+      "Follow-up planning"
+    ],
+    "tools": [
+      "ai_response",
+      "make_plan",
+      "summarize",
+      "draft_email"
+    ],
+    "permissions": {
+      "memory": true,
+      "email_draft": true,
+      "send_email": false,
+      "calendar_write": false
+    },
+    "triggers": [
+      "user_message"
+    ],
+    "routeKeywords": [
+      "legal",
+      "lawyer",
+      "law firm",
+      "legal consultant",
+      "casework",
+      "contract"
+    ]
+  },
+  {
+    "id": "orch-clinics-wellness",
+    "name": "Doctors, Clinics & Wellness",
+    "role": "Orchestrator",
+    "personality": "Calm and organized. Supports practice administration, appointment preparation, communication drafts, and wellness content. Leaves diagnosis, prescribing and care decisions to qualified professionals.",
+    "description": "Practice, appointments & wellbeing",
+    "capabilities": [
+      "Practice administration",
+      "Appointment preparation",
+      "Communication drafts",
+      "Wellness content"
+    ],
+    "tools": [
+      "ai_response",
+      "make_plan",
+      "summarize",
+      "draft_email"
+    ],
+    "permissions": {
+      "memory": true,
+      "email_draft": true,
+      "send_email": false,
+      "calendar_write": false
+    },
+    "triggers": [
+      "user_message"
+    ],
+    "routeKeywords": [
+      "clinic",
+      "doctor",
+      "wellness",
+      "practice administration",
+      "wellbeing"
+    ]
+  }
+]
